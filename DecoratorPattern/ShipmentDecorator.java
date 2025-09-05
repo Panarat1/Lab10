@@ -1,0 +1,22 @@
+package DecoratorPattern;
+import FactoryMethodPattern.*;
+
+public class ShipmentDecorator implements Shipment {
+    protected Shipment wrappedShipment;
+
+    public ShipmentDecorator(Shipment warppedShipment, Shipment wrappedShipment) {
+        this.wrappedShipment = wrappedShipment;
+    }
+
+    @Override 
+    public String getInfo() {
+        return wrappedShipment.getInfo();
+
+    }
+
+    @Override 
+    public double getCost() {
+        return wrappedShipment.getCost(); 
+    }
+    
+}
